@@ -1,0 +1,8 @@
+{
+  "_comment": "Drop into .cursor/mcp.json (project) or ~/.cursor/mcp.json (global). Setup & 15-day zero-signup trial: https://tallycrisp.com/mcp | $39 one-time lifetime buyout, zero data lock-in.",
+  "mcpServers": {
+    "tallycrisp": {
+      "url": "https://tallycrisp.com/api/mcp/oauth"
+    }
+  }
+}

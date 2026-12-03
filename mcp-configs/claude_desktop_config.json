@@ -1,0 +1,13 @@
+{
+  "_comment": "TallyCrisp Universal Remote MCP (OAuth 2.1 + PKCE). Docs & 15-day zero-signup trial: https://tallycrisp.com/mcp | $39 one-time lifetime buyout, zero data lock-in (free Excel/Word/CSV/JSON exports forever).",
+  "mcpServers": {
+    "tallycrisp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://tallycrisp.com/api/mcp/oauth"
+      ]
+    }
+  }
+}
