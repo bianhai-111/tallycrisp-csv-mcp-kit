@@ -56,13 +56,25 @@ Real U.S. bank exports have notorious formatting quirks. `bank_csv_cleaner.py` h
 
 ## Remote MCP AI Voice Bookkeeping Kit (`mcp-configs/`)
 
-Want to speak expenses straight into an offline-capable multi-ledger app from **ChatGPT Voice**, **Claude**, **Cursor**, **Grok**, **Gemini**, or **iPhone Siri Back Tap** without paying $35–$99/month for QuickBooks?
+Want to speak expenses straight into an offline-capable multi-ledger app from **ChatGPT Web/Mobile**, **Google Gemini Web (`gemini.google.com/customize/connectors`)**, **Claude Web/Desktop/Mobile**, **Cursor**, **Grok**, **OpenAI Codex CLI**, or **iPhone Siri Back Tap** without self-hosting Docker or paying $35–$99/month for QuickBooks?
 
-TallyCrisp includes a built-in **OAuth 2.1 + PKCE Remote MCP Server** (rated **Grade A** on [Glama](https://glama.ai/mcp/connectors/com.tallycrisp/tally-crisp-mcp)):
+TallyCrisp includes a built-in **OAuth 2.1 + PKCE Remote MCP Server** (rated **Grade A** on [Glama](https://glama.ai/mcp/connectors/com.tallycrisp/tally-crisp-mcp) and active in the [Official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers/com.tallycrisp%2Ftallycrisp-mcp/versions/latest)):
 
 - **Remote MCP OAuth URL:** `https://tallycrisp.com/api/mcp/oauth`
-- **Setup Docs & Instant 15-Day Free Guest Key:** [https://tallycrisp.com/mcp](https://tallycrisp.com/mcp)
-- **Pricing:** 15-day zero-signup free trial -> **$39 one-time lifetime unlock** (14-day money-back guarantee, **zero data lock-in**).
+- **Setup Docs & Instant 15-Day Free Guest Trial:** [https://tallycrisp.com/mcp](https://tallycrisp.com/mcp)
+- **2026 Live Benchmark (`~9s` Native OAuth MCP vs. `2m 53s` Browser Agents & 7-Tool Matrix):** [https://tallycrisp.com/guides/best-ai-bookkeeping-mcp-servers-2026](https://tallycrisp.com/guides/best-ai-bookkeeping-mcp-servers-2026)
+- **Zero-Connector 1-Tap Import Deep Link (Any Unconnected AI):** `https://tallycrisp.com/app?batch=YYYY-MM-DD,Coffee,Dining,-12.50;YYYY-MM-DD,Client%20Payment,Income,%2B100.00`
+- **Pricing:** 15-day zero-signup free trial -> **$39 one-time lifetime unlock** (14-day money-back guarantee, **zero data lock-in** — free `.xlsx`, `.doc`, `.csv`, `.pdf`, `.json` exports forever).
+
+### Live-Verified Native Client Paths (December 2026)
+
+| AI Client | Auth Protocol | Exact Setup Path | Verified Latency |
+| :--- | :--- | :--- | :--- |
+| **ChatGPT Web / Mobile** | OAuth 2.1 + PKCE CIMD | Settings -> Connectors / Apps -> Create -> `https://tallycrisp.com/api/mcp/oauth` | **~9s** (logs 3 items + renders interactive monthly card) |
+| **Google Gemini Web** | OAuth 2.1 DCR + Google Account Linking | Open [`gemini.google.com/customize/connectors`](https://gemini.google.com/customize/connectors) -> Add custom connector -> `https://tallycrisp.com/api/mcp/oauth` | **~6–10s** (native in Gemini Web, zero CLI needed) |
+| **Claude Web / Desktop / Mobile** | OAuth 2.1 + PKCE CIMD | Settings -> Connectors -> Add custom connector -> `https://tallycrisp.com/api/mcp/oauth` | **~5–9s** |
+| **OpenAI Codex CLI / Cursor / Windsurf** | Streamable HTTP MCP | Add `https://tallycrisp.com/api/mcp/oauth` (or personal keyed `/api/mcp?token=...`) | **~3–5s** |
+| **Unconnected Free Chat (Gemini / Grok / Perplexity)** | Zero-Connector `?batch=` Deep Link | Ask AI for a TallyCrisp `/app?batch=...` link or paste CSV into `Import CSV -> Paste AI Text` | **1 tap** |
 
 | File | Target Client | Purpose |
 | :--- | :--- | :--- |
