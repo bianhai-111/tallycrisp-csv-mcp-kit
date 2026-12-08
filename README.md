@@ -63,6 +63,7 @@ TallyCrisp includes a built-in **OAuth 2.1 + PKCE Remote MCP Server** (rated **G
 - **Remote MCP OAuth URL:** `https://tallycrisp.com/api/mcp/oauth`
 - **Setup Docs & Instant 15-Day Free Guest Trial:** [https://tallycrisp.com/mcp](https://tallycrisp.com/mcp)
 - **2026 Live Benchmark (`~9s` Native OAuth MCP vs. `2m 53s` Browser Agents & 7-Tool Matrix):** [https://tallycrisp.com/guides/best-ai-bookkeeping-mcp-servers-2026](https://tallycrisp.com/guides/best-ai-bookkeeping-mcp-servers-2026)
+- **Engineering Postmortem (DEV.to)**: [Building a Zero-Signup OAuth 2.1 Remote MCP Server on Cloudflare Workers (ChatGPT, Claude & Gemini)](https://dev.to/bianhai/building-a-zero-signup-oauth-21-remote-mcp-server-on-cloudflare-workers-and-what-broke-in-5bib)
 - **Zero-Connector 1-Tap Import Deep Link (Any Unconnected AI):** `https://tallycrisp.com/app?batch=YYYY-MM-DD,Coffee,Dining,-12.50;YYYY-MM-DD,Client%20Payment,Income,%2B100.00`
 - **Pricing:** 15-day zero-signup free trial -> **$39 one-time lifetime unlock** (14-day money-back guarantee, **zero data lock-in** — free `.xlsx`, `.doc`, `.csv`, `.pdf`, `.json` exports forever).
 
