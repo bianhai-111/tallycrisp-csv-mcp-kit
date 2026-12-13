@@ -5,7 +5,7 @@
 - **Zero External Dependencies:** Pure Python 3 standard library (`csv`, `decimal`, `re`, `argparse`).
 - **Zero Bank Passwords:** Runs completely offline on your machine; nothing is uploaded anywhere.
 - **Built for Real Solo Operators:** Handymen, plumbers, HVAC techs, 1099 freelancers, small cafes, and private household budgets.
-- **Companion Offline PWA & AI Voice Ledger:** [TallyCrisp (`tallycrisp.com`)](https://tallycrisp.com) — **15-day zero-signup free trial**, **$39 one-time lifetime unlock** (14-day refund guarantee), and **zero data lock-in** (export `.xlsx` with live formulas, `.doc`, `.csv`, `.pdf`, or `.json` free forever).
+- **Companion Offline PWA, 6-Person Shared Ledgers & AI Voice Ledger:** [TallyCrisp (`tallycrisp.com`)](https://tallycrisp.com) — **15-day zero-signup free trial**, **$39 one-time lifetime unlock** (includes unlimited private ledgers + **1 Shared Ledger for up to 6 members where 5 partners/roommates/CPAs join $0 free forever**, 30-day deleted-entry audit restore, Splitwise CSV import & 14-day refund guarantee), and **zero data lock-in** (export `.xlsx` with live formulas, `.doc`, `.csv`, `.pdf`, or `.json` free forever).
 
 ---
 
@@ -63,7 +63,6 @@ TallyCrisp includes a built-in **OAuth 2.1 + PKCE Remote MCP Server** (rated **G
 - **Remote MCP OAuth URL:** `https://tallycrisp.com/api/mcp/oauth`
 - **Setup Docs & Instant 15-Day Free Guest Trial:** [https://tallycrisp.com/mcp](https://tallycrisp.com/mcp)
 - **2026 Live Benchmark (`~9s` Native OAuth MCP vs. `2m 53s` Browser Agents & 7-Tool Matrix):** [https://tallycrisp.com/guides/best-ai-bookkeeping-mcp-servers-2026](https://tallycrisp.com/guides/best-ai-bookkeeping-mcp-servers-2026)
-- **Engineering Postmortem (DEV.to)**: [Building a Zero-Signup OAuth 2.1 Remote MCP Server on Cloudflare Workers (ChatGPT, Claude & Gemini)](https://dev.to/bianhai/building-a-zero-signup-oauth-21-remote-mcp-server-on-cloudflare-workers-and-what-broke-in-5bib)
 - **Zero-Connector 1-Tap Import Deep Link (Any Unconnected AI):** `https://tallycrisp.com/app?batch=YYYY-MM-DD,Coffee,Dining,-12.50;YYYY-MM-DD,Client%20Payment,Income,%2B100.00`
 - **Pricing:** 15-day zero-signup free trial -> **$39 one-time lifetime unlock** (14-day money-back guarantee, **zero data lock-in** — free `.xlsx`, `.doc`, `.csv`, `.pdf`, `.json` exports forever).
 
@@ -102,13 +101,15 @@ Tests cover all four major U.S. banks (Chase Checking/Card, BofA preamble skippi
 
 ---
 
-## Useful Free Web Tools & Links
+## Useful Free Web Tools & Links (Zero Signup, 100% Client-Side)
 
 - **TallyCrisp Homepage & Offline PWA:** [https://tallycrisp.com](https://tallycrisp.com)
-- **AI Voice MCP Server Docs:** [https://tallycrisp.com/mcp](https://tallycrisp.com/mcp)
-- **Free Profit Margin & Markup Calculator:** [https://tallycrisp.com/tools/profit-margin-markup-calculator](https://tallycrisp.com/tools/profit-margin-markup-calculator)
-- **Free Freelance Billable Rate Calculator:** [https://tallycrisp.com/tools/billable-rate-calculator](https://tallycrisp.com/tools/billable-rate-calculator)
+- **Private Bank Statement PDF to Excel (.xlsx) & CSV Converter (0 Bytes Uploaded):** [https://tallycrisp.com/tools/bank-pdf-to-excel-converter](https://tallycrisp.com/tools/bank-pdf-to-excel-converter)
+- **Free Group, Couple & Roommate Expense Splitter (No Daily Limit · Shareable URL):** [https://tallycrisp.com/tools/quick-expense-splitter](https://tallycrisp.com/tools/quick-expense-splitter)
+- **TallyCrisp vs. Splitwise ($39 Once · 5 Invitees $0 Free vs. 3/Day Cap):** [https://tallycrisp.com/compare/splitwise-alternative-no-subscription](https://tallycrisp.com/compare/splitwise-alternative-no-subscription)
+- **AI Voice MCP Server Docs (ChatGPT, Gemini, Claude, Grok, Codex CLI):** [https://tallycrisp.com/mcp](https://tallycrisp.com/mcp)
 - **Honest QuickBooks vs. TallyCrisp 3-Year Cost Comparison:** [https://tallycrisp.com/compare/quickbooks-alternative-no-subscription](https://tallycrisp.com/compare/quickbooks-alternative-no-subscription)
+- **Share Bookkeeping With Partner or CPA (No Seat Fees Guide):** [https://tallycrisp.com/guides/shared-bookkeeping-with-accountant-or-partner](https://tallycrisp.com/guides/shared-bookkeeping-with-accountant-or-partner)
 
 ---
 
