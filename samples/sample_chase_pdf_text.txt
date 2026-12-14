@@ -1,0 +1,15 @@
+CHASE BUSINESS COMPLETE CHECKING
+Statement Period: 11/01/2026 - 11/30/2026
+Beginning Balance 4,200.00
+
+DEPOSITS AND ADDITIONS
+11/03 Stripe Payout Client Retainer 2,850.00 7,050.00
+11/15 Zelle Payment Oak Street Remodel 1,200.00 8,250.00
+Total Deposits and Additions 4,050.00
+
+ATM & DEBIT CARD WITHDRAWALS
+11/04 Home Depot #0412 Copper & Fittings 184.65 6,865.35
+11/09 Shell Oil Fuel Station 68.40 6,796.95
+11/19 =SUM(A1:A2) Vendor Test 42.10 6,754.85
+Total Withdrawals and Debits 295.15
+Ending Balance 7,954.85

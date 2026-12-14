@@ -1,0 +1,7 @@
+Date,Description,Category,Cost,Currency,Alex,Maya,Sam
+2026-11-01,Apt 4B November Rent,Rent,2400.00,USD,1600.00,-800.00,-800.00
+2026-11-05,Trader Joe's Groceries,Groceries,135.00,USD,-45.00,90.00,-45.00
+2026-11-10,ConEd Electric Bill,Utilities,120.00,USD,-40.00,-40.00,80.00
+2026-11-12,Maya paid Alex,Payment,750.00,USD,-750.00,750.00,0.00
+2026-11-18,Fiber Internet,Utilities,75.00,USD,50.00,-25.00,-25.00
+,Total balance, , ,USD,815.00,-25.00,-790.00
