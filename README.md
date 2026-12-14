@@ -1,11 +1,12 @@
-# TallyCrisp Local Bank CSV / PDF Converter, Splitwise CSV Migrator & Remote MCP Kit (`v1.3.0`)
+# TallyCrisp Local Bank CSV / PDF Converter, Splitwise Migrator & Autonomous AI MCP Kit (`v1.4.0`)
 
-**100% offline, zero-upload Python tools & configs for private bookkeeping without Plaid or monthly subscriptions:**
+**100% offline, zero-upload Python tools & zero-dependency Node MCP CLI bridge for private bookkeeping without Plaid or monthly subscriptions:**
 
-1. **`bank_csv_cleaner.py`** — Clean **Chase, Bank of America (skips summary preamble), Amex (auto-flips reversed positive charges), Wells Fargo (headerless 5-col)** & generic Debit/Credit CSVs locally and map rows to **IRS Form 1040 Schedule C** categories (0 external dependencies).
-2. **`bank_pdf_to_csv_local.py`** *(New in `v1.3.0`)* — Convert **digital bank statement PDFs** (Chase, BofA, Barclays, Amex, HSBC) to formula-safe CSV/Excel locally with **0 bytes uploaded** (supports US `MM/DD` & UK/AU `DD/MM`, section polarity detection, trailing `CR`, and `--flip-signs`).
-3. **`splitwise_csv_migrator.py`** *(New in `v1.3.0`)* — Parse **Splitwise group CSV exports** locally, automatically strip `Category = Payment` settlement rows (preventing double-counting), compute minimum settle-up transfers, and export clean Excel/TallyCrisp CSVs.
-4. **`mcp-configs/`** — Ready-to-use **OAuth 2.1 Remote MCP** voice bookkeeping templates for **ChatGPT, Claude, Google Gemini, Cursor, Codex CLI, Grok & iPhone Siri Shortcuts**.
+1. **`npx -y github:bianhai-111/tallycrisp-csv-mcp-kit`** *(New in `v1.4.0`)* — Zero-dependency local **MCP stdio bridge & 1-click OAuth 2.1 CLI** (`mcp-bridge/bin/tallycrisp-mcp.mjs`) connecting **Claude Desktop, Cursor, Windsurf, Claude Code & VS Code** to TallyCrisp's **18 autonomous bookkeeping & CFO tools + 4 interactive MCP App UI cards** (`ui://tallycrisp/*.html`).
+2. **`bank_csv_cleaner.py`** — Clean **Chase, Bank of America (skips summary preamble), Amex (auto-flips reversed positive charges), Wells Fargo (headerless 5-col)** & generic Debit/Credit CSVs locally and map rows to **IRS Form 1040 Schedule C** categories (0 external dependencies).
+3. **`bank_pdf_to_csv_local.py`** — Convert **digital bank statement PDFs** (Chase, BofA, Barclays, Amex, HSBC) to formula-safe CSV/Excel locally with **0 bytes uploaded** (supports US `MM/DD` & UK/AU `DD/MM`, section polarity detection, trailing `CR`, and `--flip-signs`).
+4. **`splitwise_csv_migrator.py`** — Parse **Splitwise group CSV exports** locally, automatically strip `Category = Payment` settlement rows (preventing double-counting), compute minimum settle-up transfers, and export clean Excel/TallyCrisp CSVs.
+5. **`mcp-configs/`** — Ready-to-use **OAuth 2.1 Remote MCP** autonomous bookkeeping templates for **ChatGPT, Claude, Google Gemini, Cursor, Codex CLI, Grok & iPhone Siri Shortcuts**.
 
 - **Zero Bank Passwords / Zero Plaid:** Everything runs strictly offline on your own computer.
 - **Need a zero-install browser UI?**
@@ -58,20 +59,29 @@ python3 splitwise_csv_migrator.py samples/sample_splitwise_apartment.csv \
 
 ---
 
-## Remote MCP AI Voice Bookkeeping Kit (`mcp-configs/`)
+## Autonomous AI Bookkeeping MCP & Zero-Dependency CLI Bridge (`v1.4.0`)
 
-Speak receipts straight into an offline-first ledger from **ChatGPT Web/Mobile**, **Google Gemini Web (`gemini.google.com/customize/connectors`)**, **Claude Web/Desktop/Mobile**, **Cursor**, **Grok**, **OpenAI Codex CLI**, or **iPhone Siri Back Tap** — no Docker self-hosting and no $35–$99/month QuickBooks subscription.
+Speak receipts, audit recurring subscription leaks, import 52-bank CSVs, manage budgets, and render **interactive MCP App financial cards** directly inside **ChatGPT**, **Claude**, **Google Gemini**, **Cursor**, **Windsurf**, **VS Code**, **Grok**, **OpenAI Codex CLI**, or **iPhone Siri Back Tap** — no Docker self-hosting and no $35–$99/month QuickBooks subscription.
 
-- **Remote MCP OAuth 2.1 URL:** `https://tallycrisp.com/api/mcp/oauth`
+```bash
+# 1-Click OAuth 2.1 + PKCE login (15-day zero-signup trial or existing account)
+npx -y github:bianhai-111/tallycrisp-csv-mcp-kit login
+
+# Print copy-paste MCP config for Claude Desktop, Cursor, Windsurf & VS Code
+npx -y github:bianhai-111/tallycrisp-csv-mcp-kit setup
+```
+
+- **Remote MCP OAuth 2.1 URL:** `https://tallycrisp.com/api/mcp/oauth` (18 autonomous tools + 4 CFO prompts + 4 interactive `ui://tallycrisp/*.html` MCP App widgets)
 - **Verified Directory Listings:** [Official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers/com.tallycrisp%2Ftallycrisp-mcp/versions/latest) · [Glama (Grade A)](https://glama.ai/mcp/connectors/com.tallycrisp/tally-crisp-mcp) · [mcpservers.org](https://mcpservers.org/servers/tallycrisp-com-mcp)
 - **Setup Docs & 15-Day Zero-Signup Guest Trial:** [https://tallycrisp.com/mcp](https://tallycrisp.com/mcp)
 - **2026 Live Benchmark (`~9s` Native OAuth MCP vs. `2m 53s` Browser Agents):** [https://tallycrisp.com/guides/best-ai-bookkeeping-mcp-servers-2026](https://tallycrisp.com/guides/best-ai-bookkeeping-mcp-servers-2026)
 
 | File | Target Client | Purpose |
 | :--- | :--- | :--- |
-| [`mcp-configs/claude_desktop_config.json`](mcp-configs/claude_desktop_config.json) | Claude Desktop (`mcp-remote`) | 1-click OAuth 2.1 Remote MCP connection |
-| [`mcp-configs/cursor_mcp.json`](mcp-configs/cursor_mcp.json) | Cursor IDE | Direct streamable HTTP / OAuth MCP config |
-| [`mcp-configs/chatgpt_voice_prompts.md`](mcp-configs/chatgpt_voice_prompts.md) | ChatGPT / Claude / Grok / Gemini | Copy-paste & speak-aloud bookkeeping prompts |
+| [`mcp-bridge/bin/tallycrisp-mcp.mjs`](mcp-bridge/bin/tallycrisp-mcp.mjs) | Claude Desktop / Cursor / Windsurf / VS Code | Zero-dependency stdio MCP bridge & OAuth 2.1 CLI (`npx`) |
+| [`mcp-configs/claude_desktop_config.json`](mcp-configs/claude_desktop_config.json) | Claude Desktop | 1-click OAuth 2.1 MCP config |
+| [`mcp-configs/cursor_mcp.json`](mcp-configs/cursor_mcp.json) | Cursor IDE | Direct Streamable HTTP / OAuth MCP config |
+| [`mcp-configs/chatgpt_voice_prompts.md`](mcp-configs/chatgpt_voice_prompts.md) | ChatGPT / Claude / Grok / Gemini | Copy-paste & speak-aloud CFO & bookkeeping prompts |
 | [`mcp-configs/siri_shortcuts_guide.md`](mcp-configs/siri_shortcuts_guide.md) | iOS Siri Shortcuts & Back Tap | 3-second hands-free phone receipt logging |
 
 ---

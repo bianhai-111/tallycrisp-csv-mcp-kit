@@ -17,8 +17,10 @@ Log expenses, income, and job receipts hands-free right from your truck, coffee 
    https://tallycrisp.com/api/mcp/oauth
    ```
 3. Complete the 1-click OAuth prompt (or paste an instant 15-day zero-signup Guest MCP key from [https://tallycrisp.com/mcp](https://tallycrisp.com/mcp)).
-4. Start talking! TallyCrisp exposes 6 deterministic ledger tools:
-   `list_ledgers`, `add_transaction`, `add_transactions_batch`, `get_period_summary`, `search_transactions`, `export_ledger_summary`.
+4. Start talking! TallyCrisp exposes **18 autonomous bookkeeping & CFO tools** (plus 4 built-in CFO prompts and 4 interactive MCP App UI cards):
+   - Core: `list_ledgers`, `add_transaction`, `add_transactions_batch`, `update_transaction`, `delete_transaction`, `restore_transaction`, `search_transactions`
+   - Organization: `create_ledger`, `set_monthly_budget`, `manage_categories`, `bulk_recategorize`
+   - CFO Analytics & CSV: `get_period_summary`, `get_cashflow_trends`, `audit_spending_and_leaks`, `get_tax_deduction_report`, `import_bank_csv`, `export_ledger_summary`, `get_shared_audit_log`.
 
 ---
 

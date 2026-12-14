@@ -1,0 +1,19 @@
+{
+  "name": "@tallycrisp/mcp",
+  "version": "1.4.0",
+  "description": "Zero-dependency TallyCrisp Autonomous AI Bookkeeping MCP stdio bridge & 1-click OAuth 2.1 CLI (18 tools, 4 interactive MCP App UI cards, 52-bank CSV import, leak audit & Schedule C prep).",
+  "type": "module",
+  "bin": {
+    "tallycrisp-mcp": "./mcp-bridge/bin/tallycrisp-mcp.mjs"
+  },
+  "engines": {
+    "node": ">=18.17.0"
+  },
+  "homepage": "https://tallycrisp.com/mcp",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/bianhai-111/tallycrisp-csv-mcp-kit.git"
+  },
+  "license": "MIT",
+  "dependencies": {}
+}
